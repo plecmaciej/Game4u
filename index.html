@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moja bohaterka 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div id="stage">
+    <canvas id="c" width="240" height="180"></canvas>
+    <img id="gif" alt="Bazyliszek patrzy" hidden>
+    <div class="over" id="start"><h1>Hej misiaku! 💖</h1><p>Masz krótką grę do ogrania</p><button id="go">Zagraj</button></div>
+    <div class="over" id="phoneWrap" hidden><div id="phone"></div></div>
+    <div class="over" id="ask" hidden>
+      <h2>Dziękuję, że byłaś moją bohaterką w 2026.<br>Czy chcesz nią dalej być w 2027?</h2>
+      <p>Kliknij TAK albo NIE 👇</p>
+      <div><button id="yes">TAK 💖</button> <button id="no">NIE 🙄</button></div>
+    </div>
+  </div>
+  <div id="box"><canvas id="face" width="48" height="48"></canvas><div id="text">Kliknij „Zagraj” i włącz dźwięk 🔊</div><button id="next" hidden>Dalej</button></div>
+  <div id="pad"><button class="arrow" id="L" aria-label="W lewo">◀</button><button id="act" hidden></button><button class="arrow" id="R" aria-label="W prawo">▶</button></div>
+</main>
+<audio id="music" loop></audio>
+<script src="game.js"></script>
+</body>
+</html>
